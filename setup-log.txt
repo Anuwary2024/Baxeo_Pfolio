@@ -1,0 +1,2 @@
+v22.22.0
+(eval):1: command not found: npm

@@ -1,0 +1,15 @@
+{
+  "name": "bakari-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Bakari Mpilikene portfolio — frontend + backend",
+  "scripts": {
+    "setup": "bash ./scripts/setup.sh",
+    "start": "bash ./scripts/start.sh",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "bash ./scripts/run-backend.sh",
+    "build:frontend": "npm run build --prefix frontend",
+    "install:frontend": "npm install --prefix frontend",
+    "install:backend": "bash ./scripts/install-backend.sh"
+  }
+}
