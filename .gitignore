@@ -1,19 +1,41 @@
-# Dependencies
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+setup-log.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+backend/venv/
+backend/.venv/
+.venv/
+venv/
+*.egg-info/
+.eggs/
+
+# Node
 node_modules/
 frontend/node_modules/
-backend/venv/
-backend/__pycache__/
-*.pyc
+frontend/dist/
 
-# Environment (keep .env.example; copy to .env locally)
+# Environment (never commit secrets)
+.env
+.env.local
 backend/.env
 frontend/.env
-
-# Build
-frontend/dist/
-.DS_Store
 
 # IDE
 .vscode/
 .idea/
 *.swp
+*.swo
+
+# Build / cache
+.cache/
+coverage/
+*.tsbuildinfo
