@@ -12,6 +12,7 @@ const links = [
   { href: "#projects", label: "Projects" },
   { href: "#experience", label: "Experience" },
   { href: "#contact", label: "Contact" },
+  { href: "/admin", label: "Admin" },
 ];
 
 export default function Navbar() {

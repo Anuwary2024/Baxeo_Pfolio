@@ -33,3 +33,19 @@ export async function submitContact(payload) {
   const { data } = await api.post("/api/contact", payload);
   return data;
 }
+
+export async function login(password) {
+  const { data } = await api.post("/api/login", { password });
+  return data;
+}
+
+export async function fetchAllData() {
+  const { data } = await api.get("/api/data");
+  return data;
+}
+
+export async function updateAllData(payload, token) {
+  const headers = token ? { Authorization: `Bearer ${token}` } : {};
+  const { data } = await api.put("/api/data", payload, { headers });
+  return data;
+}
